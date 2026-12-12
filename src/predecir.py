@@ -8,7 +8,7 @@ import pandas as pd
 # ======================================================================
 MODELO_ACTIVO = 'RF'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
  
-LAT, LON = -0.193147, 78.508924   # Coordenadas de TU casa
+LAT, LON = -0.193147, -78.508924   # Coordenadas de TU casa
 SECTOR   = 'Las Casas'       # Sector general (SIN dirección exacta)
  
 # --- 1. Regresión Lineal (pega tus 4 coeficientes de Orange) ---
