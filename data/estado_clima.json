@@ -1,0 +1,70 @@
+{
+  "actualizado_ecuador": "2026-12-11 20:58",
+  "sector": "Las Casas",
+  "modelo_codigo": "RF",
+  "modelo_nombre": "Random Forest (Orange .pkl)",
+  "tipo_valor_extra": "prob_pct",
+  "auditoria_24h": {
+    "efectividad_pct": 75.0,
+    "vn": 0,
+    "fp": 6,
+    "fn": 0,
+    "vp": 18
+  },
+  "resumen_vivo": {
+    "horas_verificadas": 0,
+    "aciertos": 0,
+    "fallos": 0,
+    "efectividad_viva_pct": null
+  },
+  "pronostico_6h": [
+    {
+      "time": "2026-12-11T21:00",
+      "temperature_2m": 27.8,
+      "relative_humidity_2m": 82,
+      "wind_speed_10m": 13.4,
+      "pred_llueve": "Si",
+      "valor_extra": 70.0
+    },
+    {
+      "time": "2026-12-11T22:00",
+      "temperature_2m": 27.9,
+      "relative_humidity_2m": 81,
+      "wind_speed_10m": 13.5,
+      "pred_llueve": "Si",
+      "valor_extra": 70.0
+    },
+    {
+      "time": "2026-12-11T23:00",
+      "temperature_2m": 27.0,
+      "relative_humidity_2m": 85,
+      "wind_speed_10m": 13.1,
+      "pred_llueve": "Si",
+      "valor_extra": 80.0
+    },
+    {
+      "time": "2026-12-12T00:00",
+      "temperature_2m": 27.7,
+      "relative_humidity_2m": 80,
+      "wind_speed_10m": 14.9,
+      "pred_llueve": "Si",
+      "valor_extra": 70.0
+    },
+    {
+      "time": "2026-12-12T01:00",
+      "temperature_2m": 27.5,
+      "relative_humidity_2m": 83,
+      "wind_speed_10m": 13.0,
+      "pred_llueve": "Si",
+      "valor_extra": 80.0
+    },
+    {
+      "time": "2026-12-12T02:00",
+      "temperature_2m": 27.9,
+      "relative_humidity_2m": 81,
+      "wind_speed_10m": 11.6,
+      "pred_llueve": "Si",
+      "valor_extra": 70.0
+    }
+  ]
+}
