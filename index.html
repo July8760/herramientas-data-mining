@@ -973,7 +973,7 @@
         <div class="cm-wrapper">
           <div class="cm-header">
             <span class="cm-title">Matriz de Confusión 2&times;2</span>
-            <span class="section-subtitle tabular" id="cmSourceLabel">Base: 0 horas verificadas</span>
+            <span class="section-subtitle tabular" id="cmSourceLabel">Sin datos en auditoria_24h.csv</span>
           </div>
 
           <table class="cm-table tabular" aria-label="Matriz de Confusión 2x2">
@@ -2269,40 +2269,35 @@
           });
         }
 
-        // Confusion Matrix 2x2 Calculation
-        // Prefer verified records from filteredHist so it dynamically reflects the user's selected model & time window
-        const verifiedRows = filteredHist.filter(
-          r => (r.pred_llueve === 0 || r.pred_llueve === 1) && (r.llovio_real === 0 || r.llovio_real === 1)
+        // Confusion Matrix 2x2 Calculation — strictly from latest ingestion of auditoria_24h.csv
+        const auditForModel = state.auditoria.filter(row =>
+          state.selectedModel === 'ALL' ? true : row.modelo_codigo === state.selectedModel
         );
 
         let vp = 0, vn = 0, fp = 0, fn = 0;
         let sourceText = '';
 
-        if (verifiedRows.length > 0) {
-          verifiedRows.forEach(r => {
-            if (r.pred_llueve === 1 && r.llovio_real === 1) vp++;
-            else if (r.pred_llueve === 1 && r.llovio_real === 0) fp++;
-            else if (r.pred_llueve === 0 && r.llovio_real === 1) fn++;
-            else if (r.pred_llueve === 0 && r.llovio_real === 0) vn++;
+        if (auditForModel.length > 0) {
+          const sortedLatest = [...auditForModel].sort((a, b) => (a.ts || 0) - (b.ts || 0));
+          const latestDate = sortedLatest[sortedLatest.length - 1].fecha_ecuador;
+          const latestRows = sortedLatest.filter(r => r.fecha_ecuador === latestDate);
+
+          const latestByModel = new Map();
+          latestRows.forEach(r => {
+            latestByModel.set(r.modelo_codigo, r);
           });
-          sourceText = `Historial filtrado: ${verifiedRows.length} h verificadas`;
-        } else if (filteredAudit.length > 0) {
-          filteredAudit.forEach(r => {
+
+          latestByModel.forEach(r => {
             vp += r.vp;
             vn += r.vn;
             fp += r.fp;
             fn += r.fn;
           });
-          sourceText = `Acumulado auditoria_24h.csv (${vp + vn + fp + fn} obs.)`;
-        } else if (state.estado && state.estado.auditoria_24h && state.selectedModel === 'ALL') {
-          const a = state.estado.auditoria_24h;
-          vp = parseNullableNumber(a.vp) || 0;
-          vn = parseNullableNumber(a.vn) || 0;
-          fp = parseNullableNumber(a.fp) || 0;
-          fn = parseNullableNumber(a.fn) || 0;
-          sourceText = `Corte 24h estado_clima.json (${vp + vn + fp + fn} obs.)`;
+
+          const totalObs = vp + vn + fp + fn;
+          sourceText = `Última ingesta auditoria_24h.csv (${latestDate || 'reciente'} · ${totalObs} obs.)`;
         } else {
-          sourceText = '0 horas verificadas aún';
+          sourceText = 'Sin datos en auditoria_24h.csv';
         }
 
         const totalPredYes = vp + fp;
