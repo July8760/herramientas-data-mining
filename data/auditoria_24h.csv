@@ -13,3 +13,4 @@ fecha_ecuador,modelo_codigo,modelo_nombre,efectividad_24h_pct,vn,fp,fn,vp
 2026-12-16 22:18,RF,Random Forest (Orange .pkl),54.2,9,10,1,4
 2026-12-17 06:01,RF,Random Forest (Orange .pkl),54.2,9,10,1,4
 2026-12-17 12:15,RF,Random Forest (Orange .pkl),45.8,7,12,1,4
+2026-12-17 16:22,RF,Random Forest (Orange .pkl),54.2,9,11,0,4
