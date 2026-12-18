@@ -6,9 +6,9 @@ import pandas as pd
 # ======================================================================
 # BLOQUE DE CONFIGURACIÓN (SOLO EDITA ESTA SECCIÓN — IGUAL QUE SESIÓN 4)
 # ======================================================================
-MODELO_ACTIVO = 'RF'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
+MODELO_ACTIVO = 'KNN'           # Opciones: 'LINEAL', 'LOGISTICA', 'ARBOL', 'RF', 'KNN'
  
-LAT, LON = -0.193147, -78.508924   # Coordenadas de TU casa
+LAT, LON = -0.1931, -78.5089   # Coordenadas de TU casa
 SECTOR   = 'Las Casas'       # Sector general (SIN dirección exacta)
  
 # --- 1. Regresión Lineal (pega tus 4 coeficientes de Orange) ---
