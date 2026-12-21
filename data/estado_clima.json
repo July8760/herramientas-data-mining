@@ -1,42 +1,34 @@
 {
-  "actualizado_ecuador": "2026-12-21 02:05",
+  "actualizado_ecuador": "2026-12-21 03:05",
   "sector": "Las Casas",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
   "tipo_valor_extra": "prob_pct",
   "auditoria_24h": {
-    "efectividad_pct": 62.5,
-    "vn": 9,
-    "fp": 4,
+    "efectividad_pct": 58.3,
+    "vn": 8,
+    "fp": 5,
     "fn": 5,
     "vp": 6
   },
   "resumen_vivo": {
-    "horas_verificadas": 71,
-    "aciertos": 42,
+    "horas_verificadas": 72,
+    "aciertos": 43,
     "fallos": 29,
-    "efectividad_viva_pct": 59.2
+    "efectividad_viva_pct": 59.7
   },
   "pronostico_6h": [
     {
-      "time": "2026-12-21T03:00",
-      "temperature_2m": 10.4,
-      "relative_humidity_2m": 85,
-      "wind_speed_10m": 2.8,
+      "time": "2026-12-21T04:00",
+      "temperature_2m": 10.1,
+      "relative_humidity_2m": 84,
+      "wind_speed_10m": 3.9,
       "pred_llueve": "No",
       "valor_extra": 40.0
     },
     {
-      "time": "2026-12-21T04:00",
-      "temperature_2m": 10.0,
-      "relative_humidity_2m": 86,
-      "wind_speed_10m": 2.4,
-      "pred_llueve": "No",
-      "valor_extra": 20.0
-    },
-    {
       "time": "2026-12-21T05:00",
-      "temperature_2m": 10.1,
+      "temperature_2m": 9.9,
       "relative_humidity_2m": 84,
       "wind_speed_10m": 3.3,
       "pred_llueve": "No",
@@ -44,27 +36,35 @@
     },
     {
       "time": "2026-12-21T06:00",
-      "temperature_2m": 10.1,
-      "relative_humidity_2m": 82,
-      "wind_speed_10m": 2.8,
+      "temperature_2m": 9.7,
+      "relative_humidity_2m": 84,
+      "wind_speed_10m": 2.4,
       "pred_llueve": "No",
-      "valor_extra": 40.0
+      "valor_extra": 20.0
     },
     {
       "time": "2026-12-21T07:00",
-      "temperature_2m": 11.7,
+      "temperature_2m": 11.2,
       "relative_humidity_2m": 80,
-      "wind_speed_10m": 3.3,
+      "wind_speed_10m": 3.4,
       "pred_llueve": "No",
       "valor_extra": 20.0
     },
     {
       "time": "2026-12-21T08:00",
-      "temperature_2m": 13.8,
-      "relative_humidity_2m": 69,
-      "wind_speed_10m": 4.6,
+      "temperature_2m": 13.7,
+      "relative_humidity_2m": 65,
+      "wind_speed_10m": 3.3,
       "pred_llueve": "No",
-      "valor_extra": 0.0
+      "valor_extra": 40.0
+    },
+    {
+      "time": "2026-12-21T09:00",
+      "temperature_2m": 15.2,
+      "relative_humidity_2m": 62,
+      "wind_speed_10m": 5.8,
+      "pred_llueve": "No",
+      "valor_extra": 20.0
     }
   ]
 }
