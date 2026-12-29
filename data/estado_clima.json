@@ -1,5 +1,5 @@
 {
-  "actualizado_ecuador": "2026-12-29 15:05",
+  "actualizado_ecuador": "2026-12-29 16:05",
   "sector": "Las Casas",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
@@ -12,20 +12,12 @@
     "vp": 11
   },
   "resumen_vivo": {
-    "horas_verificadas": 274,
-    "aciertos": 180,
+    "horas_verificadas": 275,
+    "aciertos": 181,
     "fallos": 94,
-    "efectividad_viva_pct": 65.7
+    "efectividad_viva_pct": 65.8
   },
   "pronostico_6h": [
-    {
-      "time": "2026-12-29T16:00",
-      "temperature_2m": 15.1,
-      "relative_humidity_2m": 87,
-      "wind_speed_10m": 3.5,
-      "pred_llueve": "Si",
-      "valor_extra": 100.0
-    },
     {
       "time": "2026-12-29T17:00",
       "temperature_2m": 13.7,
@@ -65,6 +57,14 @@
       "wind_speed_10m": 0.3,
       "pred_llueve": "No",
       "valor_extra": 20.0
+    },
+    {
+      "time": "2026-12-29T22:00",
+      "temperature_2m": 12.4,
+      "relative_humidity_2m": 99,
+      "wind_speed_10m": 1.1,
+      "pred_llueve": "No",
+      "valor_extra": 40.0
     }
   ]
 }
