@@ -1,70 +1,70 @@
 {
-  "actualizado_ecuador": "2027-01-02 15:05",
+  "actualizado_ecuador": "2027-01-02 16:05",
   "sector": "Las Casas",
   "modelo_codigo": "KNN",
   "modelo_nombre": "k-NN (Orange .pkl)",
   "tipo_valor_extra": "prob_pct",
   "auditoria_24h": {
-    "efectividad_pct": 87.5,
-    "vn": 10,
-    "fp": 3,
-    "fn": 0,
-    "vp": 11
+    "efectividad_pct": 79.2,
+    "vn": 9,
+    "fp": 4,
+    "fn": 1,
+    "vp": 10
   },
   "resumen_vivo": {
-    "horas_verificadas": 369,
-    "aciertos": 252,
+    "horas_verificadas": 370,
+    "aciertos": 253,
     "fallos": 117,
-    "efectividad_viva_pct": 68.3
+    "efectividad_viva_pct": 68.4
   },
   "pronostico_6h": [
     {
-      "time": "2027-01-02T16:00",
-      "temperature_2m": 15.2,
-      "relative_humidity_2m": 86,
-      "wind_speed_10m": 4.3,
+      "time": "2027-01-02T17:00",
+      "temperature_2m": 13.5,
+      "relative_humidity_2m": 89,
+      "wind_speed_10m": 4.8,
       "pred_llueve": "Si",
       "valor_extra": 100.0
-    },
-    {
-      "time": "2027-01-02T17:00",
-      "temperature_2m": 14.6,
-      "relative_humidity_2m": 90,
-      "wind_speed_10m": 3.8,
-      "pred_llueve": "Si",
-      "valor_extra": 80.0
     },
     {
       "time": "2027-01-02T18:00",
-      "temperature_2m": 13.0,
-      "relative_humidity_2m": 95,
-      "wind_speed_10m": 3.6,
-      "pred_llueve": "Si",
-      "valor_extra": 100.0
-    },
-    {
-      "time": "2027-01-02T19:00",
-      "temperature_2m": 12.9,
-      "relative_humidity_2m": 98,
-      "wind_speed_10m": 1.6,
+      "temperature_2m": 12.8,
+      "relative_humidity_2m": 94,
+      "wind_speed_10m": 2.7,
       "pred_llueve": "Si",
       "valor_extra": 60.0
     },
     {
-      "time": "2027-01-02T20:00",
-      "temperature_2m": 12.6,
+      "time": "2027-01-02T19:00",
+      "temperature_2m": 12.9,
       "relative_humidity_2m": 96,
-      "wind_speed_10m": 2.7,
+      "wind_speed_10m": 2.2,
       "pred_llueve": "Si",
       "valor_extra": 100.0
     },
     {
+      "time": "2027-01-02T20:00",
+      "temperature_2m": 12.4,
+      "relative_humidity_2m": 100,
+      "wind_speed_10m": 1.4,
+      "pred_llueve": "Si",
+      "valor_extra": 60.0
+    },
+    {
       "time": "2027-01-02T21:00",
-      "temperature_2m": 12.6,
+      "temperature_2m": 12.5,
       "relative_humidity_2m": 99,
-      "wind_speed_10m": 0.9,
+      "wind_speed_10m": 3.7,
+      "pred_llueve": "Si",
+      "valor_extra": 80.0
+    },
+    {
+      "time": "2027-01-02T22:00",
+      "temperature_2m": 12.5,
+      "relative_humidity_2m": 99,
+      "wind_speed_10m": 1.9,
       "pred_llueve": "No",
-      "valor_extra": 20.0
+      "valor_extra": 40.0
     }
   ]
 }
